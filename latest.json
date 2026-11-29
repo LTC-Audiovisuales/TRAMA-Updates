@@ -1,6 +1,6 @@
 {
-  "version": "0.6.3",
-  "versionCode": 11201,
-  "apk": "https://github.com/LTC-Audiovisuales/TRAMA-Updates/releases/download/v0.6.3-11201/TRAMA-Alpha-0.6.3.apk",
-  "notes": "Mejor lectura de fotografías y radar editorial con fuentes directas."
+  "version": "0.6.4",
+  "versionCode": 11301,
+  "apk": "https://github.com/LTC-Audiovisuales/TRAMA-Updates/releases/download/v0.6.4-11301/TRAMA-Alpha-0.6.4.apk",
+  "notes": "Selector nativo Android y preferencias de indumentaria."
 }
