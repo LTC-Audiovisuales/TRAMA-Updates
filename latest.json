@@ -1,6 +1,6 @@
 {
-  "version": "0.7.0",
-  "versionCode": 11401,
-  "apk": "https://github.com/LTC-Audiovisuales/TRAMA-Updates/releases/download/v0.7.0-11401/TRAMA-Alpha-0.7.0.apk",
-  "notes": "Referencias de catálogo reconstruidas y reemplazo de fotografías."
+  "version": "0.7.3",
+  "versionCode": 11501,
+  "apk": "https://github.com/LTC-Audiovisuales/TRAMA-Updates/releases/download/v0.7.3-11501/TRAMA-Alpha-0.7.3.apk",
+  "notes": "Identidad Georgia y motor generativo opcional."
 }
