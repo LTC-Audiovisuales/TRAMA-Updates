@@ -1,6 +1,6 @@
 {
-  "version": "0.7.5",
-  "versionCode": 11801,
-  "apk": "https://github.com/LTC-Audiovisuales/TRAMA-Updates/releases/download/v0.7.5-11801/TRAMA-Alpha-0.7.5.apk",
-  "notes": "Explorador de estilos por descripción y prendas propias."
+  "version": "0.7.6",
+  "versionCode": 11901,
+  "apk": "https://github.com/LTC-Audiovisuales/TRAMA-Updates/releases/download/v0.7.6-11901/TRAMA-Alpha-0.7.6.apk",
+  "notes": "Buscador de estilos y actualizador con doble consulta sin caché."
 }
